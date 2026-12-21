@@ -5,7 +5,7 @@ from os import path
 
 class BaseRecipe:
     # Optional metadata
-    license     = "GNU-3.0"
+    license     = "GPL-3.0-or-later"
     author      = "Borja Pozo Wals", "borja.pozo@gmail.com"
 
     # Binary configuration
@@ -85,5 +85,5 @@ class ConanBase(ConanFile):
     version = "1.0.0"
     package_type = "python-require"
     # Optional metadata
-    license     = "GNU-3.0"
+    license     = "GPL-3.0-or-later"
     author      = "Borja Pozo Wals", "borja.pozo@gmail.com"
